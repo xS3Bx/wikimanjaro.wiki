@@ -1,1 +1,0 @@
-![manjaro](http://www.manjaro.fr/forum/styles/Pro-Manjaro/imageset/site_logo.png)
