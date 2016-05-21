@@ -1,4 +1,4 @@
-<center>[[File:skin2.png]]</center>
+![manjaro](http://www.manjaro.fr/forum/styles/Pro-Manjaro/imageset/site_logo.png)
 <center>'''Bienvenue dans le Wiki Manjaro !'''</center>
 
 
